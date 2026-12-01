@@ -1,0 +1,15 @@
+{
+  "name": "dealroom",
+  "owner": { "name": "Dealroom", "url": "https://dealroom.co" },
+  "metadata": {
+    "description": "Dealroom plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "dealroom",
+      "source": "./plugins/dealroom",
+      "description": "The Dealroom MCP server, the dealroom-research skill and guidance for the dealroom CLI.",
+      "category": "data"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dealroom": {
+      "type": "http",
+      "url": "https://mcp.dealroom.app/mcp"
+    }
+  }
+}

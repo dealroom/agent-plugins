@@ -1,0 +1,19 @@
+{
+  "name": "dealroom",
+  "version": "0.1.2",
+  "description": "Dealroom data on startups, investors, funding rounds and ecosystems in Claude Code: the Dealroom MCP server, the dealroom-research skill and guidance for the dealroom CLI.",
+  "author": {
+    "name": "Dealroom",
+    "url": "https://dealroom.co"
+  },
+  "homepage": "https://dealroom.co",
+  "license": "Apache-2.0",
+  "keywords": [
+    "dealroom",
+    "startups",
+    "venture capital",
+    "research",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://dealroom.co/privacy-policy"
+}
