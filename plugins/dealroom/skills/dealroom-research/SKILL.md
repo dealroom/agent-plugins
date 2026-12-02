@@ -39,9 +39,9 @@ the filter traps in detail, read
    value, a region where a country sweep was meant, or an identifier of the
    wrong kind. Check the filter (the tools report value checks after a zero)
    before you report an empty market.
-6. **Deliver; don't ask back.** When the request is ambiguous, pick the most
-   reasonable reading, state it, and answer. Offer the alternative in one line.
-   Stalling to ask the user is a failed answer.
+6. **Answer the most reasonable reading.** When the request is ambiguous, pick
+   the most reasonable reading, state it, and answer. Offer the alternative in
+   one line. Ask the user only when no reading is reasonable.
 7. **Separate Dealroom from the web.** Label what came from Dealroom (ids,
    rounds, founder labels, Signal rating) and what came from web sources.
    Where they disagree, say so and say which is better corroborated.
@@ -138,5 +138,6 @@ answer, not how you got it:
   you won't use. `dealroom_search` is free.
 - Contact details (emails, phone numbers) are not available. Say so and point
   to LinkedIn or the company; never invent one.
-- Past the per-call ceilings (bulk exports, thousands of ids), point the user
-  to the `dealroom` CLI instead of looping.
+- Past the per-call ceilings (bulk exports, thousands of ids), don't loop: say
+  what the answer covers, and that the `dealroom` CLI handles larger sets if
+  the user wants that.
