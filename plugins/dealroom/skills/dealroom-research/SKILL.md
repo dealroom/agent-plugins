@@ -48,7 +48,7 @@ the filter traps in detail, read
 8. **Name the gap, in one line.** A missing amount, a $0 funding total or a
    sparse career is often a coverage gap, not a true zero. Say what it means
    for this answer ("no funding recorded; this may be a coverage gap") instead
-   of concluding, and never diagnose or critique Dealroom's data.
+   of concluding.
 
 ## Workflow
 
