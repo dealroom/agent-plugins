@@ -136,8 +136,10 @@ answer, not how you got it:
   `response_format: detailed` only when a field you need is missing.
 - List and brief calls spend the user's credits per row, so don't fetch rows
   you won't use. `dealroom_search` is free.
-- Contact details (emails, phone numbers) are not available. Say so and point
-  to LinkedIn or the company; never invent one.
+- Email addresses are never returned. `dealroom_person` says whether Dealroom
+  has a business email for someone (`has_business_email`); the user reveals it
+  on the person's profile in the Dealroom app, for credits. Phone numbers are
+  not available. Otherwise point to LinkedIn or the company; never invent one.
 - Past the per-call ceilings (bulk exports, thousands of ids), don't loop: say
   what the answer covers, and that the `dealroom` CLI handles larger sets if
   the user wants that.

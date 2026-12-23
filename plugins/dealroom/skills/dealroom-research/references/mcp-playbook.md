@@ -88,8 +88,9 @@ understate what a crypto company raised.
 4. Name sparse records: a career that lists only the current company means
    prior experience rests on web sources.
 
-Contact details are not in the Dealroom MCP. Say so; never produce an email
-address.
+The Dealroom MCP says whether a person has a business email on record
+(`has_business_email`) but never returns the address: the user reveals it on
+the person's profile in the Dealroom app. Never produce an email address.
 
 ## Lists
 
